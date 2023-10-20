@@ -1,5 +1,5 @@
 
-
+1.1QUESTION AND ANSWER
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
@@ -18,4 +18,5 @@
 13 | Once the winding is completed, can it can be easily dispensed | yes |   | yes |  
 14 | will it show the indication after completion? | yes, it will indicate you |   | yes |  
 15 | Can the winding machine also wind the fabric cloth instead of copper wire? | yes, it can |   | yes |  
+
 
