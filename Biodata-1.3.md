@@ -1,5 +1,0 @@
-|NAME|SHREYA NAVALGUND|
-|----|----------------|
-|ADDRESS|LINGARAJ NAGAR RAGHAVENDRA COLONY NORTH HUBLI|
-|EMAIL|shreyanavalgund9@gmail.com|
-|GITHUB|Shreya10bvb2004|
